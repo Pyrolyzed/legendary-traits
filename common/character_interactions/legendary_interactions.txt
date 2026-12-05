@@ -1,0 +1,23 @@
+﻿make_legendary = {
+    category = interaction_category_uncategorized
+
+    auto_accept = yes
+    use_diplomatic_range = no
+    ignores_pending_interaction_block = yes
+
+    ai_will_do = {
+        base = 0
+    }
+
+    is_shown = {
+        scope:recipient = {
+            NOT = { has_trait = legendary }
+        }
+    }
+
+    on_accept = {
+        scope:recipient = {
+            add_trait = legendary
+        }
+    }
+}
