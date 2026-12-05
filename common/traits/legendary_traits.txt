@@ -3,22 +3,27 @@
 
     opposites = { incapable }
 
-    lifestyle_reveler_xp_gain_mult = 0.75
-    pilgrim_xp_gain_mult = 0.75
-    trait_track_travel_xp_gain_mult = 0.75
-    trait_track_danger_xp_gain_mult = 0.75
-    trait_track_caravaneer_xp_gain_mult = 0.75
-    trait_track_artisan_xp_gain_mult = 0.75
-    trait_track_creditor_xp_gain_mult = 0.75
-    lifestyle_hunter_xp_gain_mult = 0.75
-    monthly_lifestyle_xp_gain_mult = 0.75
-    monthly_dynasty_prestige_mult = 0.25
-    monthly_dynasty_prestige = 0.1
+    lifestyle_reveler_xp_gain_mult = 1
+    pilgrim_xp_gain_mult = 1
+    trait_track_travel_xp_gain_mult = 1
+    trait_track_danger_xp_gain_mult = 1
+    trait_track_caravaneer_xp_gain_mult = 1
+    trait_track_artisan_xp_gain_mult = 1
+    trait_track_creditor_xp_gain_mult = 1
+    lifestyle_hunter_xp_gain_mult = 1
+    monthly_lifestyle_xp_gain_mult = 1
+    monthly_dynasty_prestige_mult = 0.3
+    monthly_dynasty_prestige = 0.25
     monthly_prestige_gain_mult = 0.5
     enemy_hostile_scheme_phase_duration_add = 25
     enemy_hostile_scheme_success_chance_max_add = -40
     enemy_hostile_scheme_success_chance_growth_add = -3
-
+    personal_scheme_phase_duration_add = -10
+    hostile_scheme_phase_duration_add = -10
+    owned_personal_scheme_success_chance_max_add = 10
+    owned_hostile_scheme_success_chance_add = 10
+    owned_personal_scheme_success_chance_growth_add = 2
+    owned_hostile_scheme_success_chance_growth_add = 2
     attraction_opinion = 10
     same_opinion = 20
 

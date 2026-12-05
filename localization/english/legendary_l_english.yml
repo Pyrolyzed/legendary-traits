@@ -1,4 +1,4 @@
 ﻿l_english:
     trait_legendary:0 "Legendary"
     trait_legendary_desc:0 "This character is a legendary figure, known for their extraordinary abilities and achievements. They have left a lasting impact on history and are revered by many."
-    make_legendary_interaction:0 "Make Legendary"
+    make_legendary:0 "Make Legendary"
